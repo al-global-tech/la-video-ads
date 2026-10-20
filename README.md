@@ -128,7 +128,7 @@ Stars and licenses: GitHub API, 15 Oct 2026, refreshed with `build.py`. Code lic
 
 Know another open-source tool that checks a video ad before launch? Open a pull request.
 
-Want a check right now: [Quelta](https://quelta.ai/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-ai-video-ads) reviews a vertical video ad for a platform, country and audience age, scores it 0–100 and timecodes every mistake. Free, 5 reviews a day, no sign-up.
+Want to try it on your own ad: [Quelta](https://quelta.ai/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-ai-video-ads) scores a vertical video ad 0–100 for each market and audience, explains what's weak (the hook, the on-screen text, the visuals) and makes the fixed version for that market in one click.
 
 ## On Hugging Face
 
